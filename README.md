@@ -125,7 +125,7 @@ RxJava resources
 
 ## Library
 
-* [retrofit](https://github.com/square/retrofit) ⭐ 43,948 | 🐛 149 | 🌐 Java | 📅 2026-11-28 -支持RxJava的网络请求库
+* [retrofit](https://github.com/square/retrofit) ⭐ 43,950 | 🐛 149 | 🌐 Java | 📅 2026-11-30 -支持RxJava的网络请求库
 
 * [RxAndroid](https://github.com/ReactiveX/RxAndroid) ⭐ 19,891 | 🐛 1 | 🌐 Java | 📅 2026-11-02 -RxJava的Android拓展
 
@@ -133,7 +133,7 @@ RxJava resources
 
 * [RxBinding](https://github.com/JakeWharton/RxBinding) ⚠️ Archived -安卓UI控件的RxJava绑定API
 
-* [RxLifecycle](https://github.com/trello/RxLifecycle) ⭐ 7,628 | 🐛 4 | 🌐 Java | 📅 2023-03-23 -帮助使用了RxJava的安卓应用控制生命周期
+* [RxLifecycle](https://github.com/trello/RxLifecycle) ⭐ 7,627 | 🐛 4 | 🌐 Java | 📅 2023-03-23 -帮助使用了RxJava的安卓应用控制生命周期
 
 * [sqlbrite](https://github.com/square/sqlbrite) ⚠️ Archived -支持RxJava的sqlite数据库
 
@@ -143,7 +143,7 @@ RxJava resources
 
 * [reark](https://github.com/reark/reark) ⭐ 2,053 | 🐛 10 | 🌐 Java | 📅 2018-06-23 -RxJava architecture library for Android
 
-* [rx-preferences](https://github.com/f2prateek/rx-preferences) ⭐ 1,518 | 🐛 19 | 🌐 Java | 📅 2023-05-24 -使SharedPreferences支持RxJava
+* [rx-preferences](https://github.com/f2prateek/rx-preferences) ⭐ 1,517 | 🐛 19 | 🌐 Java | 📅 2023-05-24 -使SharedPreferences支持RxJava
 
 * [frodo](https://github.com/android10/frodo) ⭐ 1,459 | 🐛 16 | 🌐 Java | 📅 2018-08-30 -Android Library for Logging RxJava Observables and Subscribers.
 
@@ -159,4 +159,4 @@ RxJava resources
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
