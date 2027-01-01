@@ -9,7 +9,7 @@
           "description": "Jake大神的项目，里面有RxJava和Retrofit一起使用的例子",
           "children": [],
           "repo_info": {
-            "archived": false,
+            "archived": true,
             "description": "A sample Android app which showcases advanced usage of Dagger among other open source libraries.",
             "homepage": "https://www.youtube.com/watch?v=0XHx9jtxIxU",
             "id": 14393731,
@@ -19,7 +19,7 @@
             "open_issues": 14,
             "owner": "JakeWharton",
             "repo": "u2020",
-            "stars": 5607,
+            "stars": 5602,
             "topics": []
           },
           "first_seen": "2026-08-28T19:37:02.950Z"
@@ -40,7 +40,7 @@
             "open_issues": 5,
             "owner": "ribot",
             "repo": "android-boilerplate",
-            "stars": 3990,
+            "stars": 3987,
             "topics": []
           },
           "first_seen": "2026-08-28T19:37:02.950Z"
@@ -61,7 +61,7 @@
             "open_issues": 10,
             "owner": "reark",
             "repo": "reark",
-            "stars": 2053,
+            "stars": 2054,
             "topics": []
           },
           "first_seen": "2026-08-28T19:37:02.950Z"
@@ -82,7 +82,7 @@
             "open_issues": 16,
             "owner": "maoruibin",
             "repo": "TranslateApp",
-            "stars": 1812,
+            "stars": 1809,
             "topics": [
               "app",
               "dagger",
@@ -129,7 +129,7 @@
             "open_issues": 0,
             "owner": "jiang111",
             "repo": "RxJavaApp",
-            "stars": 1029,
+            "stars": 1027,
             "topics": [
               "android",
               "operator",
@@ -156,7 +156,7 @@
             "open_issues": 1,
             "owner": "maoruibin",
             "repo": "AppPlus",
-            "stars": 435,
+            "stars": 434,
             "topics": [
               "apktool",
               "app",
@@ -182,7 +182,7 @@
             "open_issues": 6,
             "owner": "dlew",
             "repo": "android-gfycat",
-            "stars": 359,
+            "stars": 358,
             "topics": []
           },
           "first_seen": "2026-08-28T19:37:02.950Z"
@@ -209,7 +209,7 @@
             "open_issues": 10,
             "owner": "kaushikgopal",
             "repo": "RxJava-Android-Samples",
-            "stars": 7484,
+            "stars": 7477,
             "topics": [
               "concurrency",
               "example",
@@ -240,7 +240,7 @@
             "open_issues": 1,
             "owner": "esoxjem",
             "repo": "MovieGuide",
-            "stars": 2595,
+            "stars": 2592,
             "topics": [
               "android",
               "clean-architecture",
@@ -269,7 +269,7 @@
             "open_issues": 21,
             "owner": "Froussios",
             "repo": "Intro-To-RxJava",
-            "stars": 2027,
+            "stars": 2026,
             "topics": []
           },
           "first_seen": "2026-08-28T19:37:02.950Z"
@@ -290,7 +290,7 @@
             "open_issues": 8,
             "owner": "jhusain",
             "repo": "learnrxjava",
-            "stars": 753,
+            "stars": 752,
             "topics": []
           },
           "first_seen": "2026-08-28T19:37:02.950Z"
@@ -311,7 +311,7 @@
             "open_issues": 1,
             "owner": "SmartDengg",
             "repo": "RxWeather",
-            "stars": 562,
+            "stars": 560,
             "topics": [
               "mvp",
               "mvp-android",
@@ -337,7 +337,7 @@
             "open_issues": 0,
             "owner": "SmartDengg",
             "repo": "RxBlur",
-            "stars": 542,
+            "stars": 541,
             "topics": [
               "rxandroid",
               "rxjava",
@@ -364,11 +364,11 @@
             "id": 892275,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T21:13:21Z",
-            "open_issues": 149,
+            "last_commit": "2026-12-31T12:59:30Z",
+            "open_issues": 148,
             "owner": "lysine-dev",
             "repo": "retrofit",
-            "stars": 43944,
+            "stars": 43938,
             "topics": [
               "android",
               "java"
@@ -388,11 +388,11 @@
             "id": 23095954,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-02T11:56:35Z",
+            "last_commit": "2026-12-15T05:49:45Z",
             "open_issues": 1,
             "owner": "ReactiveX",
             "repo": "RxAndroid",
-            "stars": 19892,
+            "stars": 19868,
             "topics": []
           },
           "first_seen": "2026-08-28T19:37:02.950Z"
@@ -413,7 +413,7 @@
             "open_issues": 100,
             "owner": "tbruyelle",
             "repo": "RxPermissions",
-            "stars": 10376,
+            "stars": 10369,
             "topics": [
               "android",
               "android-permissions",
@@ -438,7 +438,7 @@
             "open_issues": 42,
             "owner": "JakeWharton",
             "repo": "RxBinding",
-            "stars": 9555,
+            "stars": 9546,
             "topics": []
           },
           "first_seen": "2026-08-28T19:37:02.950Z"
@@ -459,7 +459,7 @@
             "open_issues": 4,
             "owner": "trello-archive",
             "repo": "RxLifecycle",
-            "stars": 7627,
+            "stars": 7619,
             "topics": []
           },
           "first_seen": "2026-08-28T19:37:02.950Z"
@@ -480,7 +480,7 @@
             "open_issues": 5,
             "owner": "square",
             "repo": "sqlbrite",
-            "stars": 4515,
+            "stars": 4510,
             "topics": []
           },
           "first_seen": "2026-08-28T19:37:02.950Z"
@@ -501,7 +501,7 @@
             "open_issues": 42,
             "owner": "pushtorefresh",
             "repo": "storio",
-            "stars": 2525,
+            "stars": 2521,
             "topics": [
               "android",
               "rxjava",
@@ -527,7 +527,7 @@
             "open_issues": 33,
             "owner": "mcharmas",
             "repo": "Android-ReactiveLocation",
-            "stars": 2093,
+            "stars": 2088,
             "topics": []
           },
           "first_seen": "2026-08-28T19:37:02.950Z"
@@ -548,7 +548,7 @@
             "open_issues": 10,
             "owner": "reark",
             "repo": "reark",
-            "stars": 2053,
+            "stars": 2054,
             "topics": []
           },
           "first_seen": "2026-08-28T19:37:02.950Z"
@@ -569,7 +569,7 @@
             "open_issues": 19,
             "owner": "f2prateek",
             "repo": "rx-preferences",
-            "stars": 1517,
+            "stars": 1515,
             "topics": []
           },
           "first_seen": "2026-08-28T19:37:02.950Z"
@@ -590,7 +590,7 @@
             "open_issues": 16,
             "owner": "android10",
             "repo": "frodo",
-            "stars": 1459,
+            "stars": 1457,
             "topics": [
               "android",
               "android-development",
@@ -608,7 +608,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T09:28:22.245Z",
+    "last_updated": "2027-01-01T16:11:11.285Z",
     "original_repository_info": {
       "archived": false,
       "description": "RxJava resources",
@@ -620,7 +620,7 @@
       "open_issues": 7,
       "owner": "happydog-intj",
       "repo": "Awesome-RxJava",
-      "stars": 4803,
+      "stars": 4798,
       "topics": []
     },
     "original_repository_sha": "007c710ea17429252068c2beed1112eeb2a2b3cc",

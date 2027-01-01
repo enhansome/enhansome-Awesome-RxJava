@@ -80,7 +80,7 @@ RxJava resources
 
 ## 书籍
 
-* [【译】RxJava Essentials 中文翻译版](https://github.com/yuxingxin/RxJava-Essentials-CN) ⭐ 1,262 | 🐛 0 | 🌐 CSS | 📅 2017-09-04 -Ivan.Morgillo所写一书的中文翻译版本
+* [【译】RxJava Essentials 中文翻译版](https://github.com/yuxingxin/RxJava-Essentials-CN) ⭐ 1,262 | 🐛 0 | 🌐 CSS | 📅 2026-12-06 -Ivan.Morgillo所写一书的中文翻译版本
 
 ## Test
 
@@ -90,62 +90,62 @@ RxJava resources
 
 ## App
 
-* [JakeWharton/u2020](https://github.com/JakeWharton/u2020) ⭐ 5,607 | 🐛 14 | 🌐 Java | 📅 2023-05-28 -Jake大神的项目，里面有RxJava和Retrofit一起使用的例子
+* [JakeWharton/u2020](https://github.com/JakeWharton/u2020) ⚠️ Archived -Jake大神的项目，里面有RxJava和Retrofit一起使用的例子
 
-* [android-boilerplate](https://github.com/ribot/android-boilerplate) ⭐ 3,990 | 🐛 5 | 🌐 Java | 📅 2018-06-01 -使用RxJava+Retrofit+MVP的app，并了结合详细的测试用例
+* [android-boilerplate](https://github.com/ribot/android-boilerplate) ⭐ 3,987 | 🐛 5 | 🌐 Java | 📅 2018-06-01 -使用RxJava+Retrofit+MVP的app，并了结合详细的测试用例
 
-* [rx-android-architecture](https://github.com/tehmou/rx-android-architecture) ⭐ 2,053 | 🐛 10 | 🌐 Java | 📅 2018-06-23 -Android中使用Rx的一种架构
+* [rx-android-architecture](https://github.com/tehmou/rx-android-architecture) ⭐ 2,054 | 🐛 10 | 🌐 Java | 📅 2018-06-23 -Android中使用Rx的一种架构
 
 * [TranslateApp](https://github.com/maoruibin/TranslateApp) ⚠️ Archived - 一个使用 MVP+Dagger2+RxJava+Retrofit的实现手机端『划词翻译』功能的App - 咕咚翻译
 
 * [Avengers](https://github.com/saulmm/Avengers) ⭐ 1,073 | 🐛 19 | 🌐 Java | 📅 2016-12-28 - 一个使用Retrofit+RxJava+MVP的app
 
-* [RxJavaApp](https://github.com/jiang111/RxJavaApp) ⭐ 1,029 | 🐛 0 | 🌐 Java | 📅 2023-12-18 -用于学习RxJava操作符的APP
+* [RxJavaApp](https://github.com/jiang111/RxJavaApp) ⭐ 1,027 | 🐛 0 | 🌐 Java | 📅 2023-12-18 -用于学习RxJava操作符的APP
 
-* [AppPlus](https://github.com/maoruibin/AppPlus) ⭐ 435 | 🐛 1 | 🌐 Java | 📅 2017-09-20 - 一个可以用于传送Apk文件，提取APK文件等的工具软件。
+* [AppPlus](https://github.com/maoruibin/AppPlus) ⭐ 434 | 🐛 1 | 🌐 Java | 📅 2017-09-20 - 一个可以用于传送Apk文件，提取APK文件等的工具软件。
 
-* [android-gfycat](https://github.com/dlew/android-gfycat) ⭐ 359 | 🐛 6 | 🌐 Java | 📅 2020-07-17 -Android application that loads gifs via gfycat for efficiency's sake
+* [android-gfycat](https://github.com/dlew/android-gfycat) ⭐ 358 | 🐛 6 | 🌐 Java | 📅 2020-07-17 -Android application that loads gifs via gfycat for efficiency's sake
 
 \*[Realm结合Rxjava的使用](https://realm.io/docs/java/latest/#rxjava) -Realm结合Rxjava的使用
 
 ## Example
 
-* [RxJava-Android-Samples](https://github.com/kaushikgopal/RxJava-Android-Samples) ⭐ 7,484 | 🐛 10 | 🌐 Java | 📅 2023-08-08-Learning RxJava for Android by example
+* [RxJava-Android-Samples](https://github.com/kaushikgopal/RxJava-Android-Samples) ⭐ 7,477 | 🐛 10 | 🌐 Java | 📅 2023-08-08-Learning RxJava for Android by example
 
-* [MovieGuide](https://github.com/esoxjem/MovieGuide) ⭐ 2,595 | 🐛 1 | 🌐 Java | 📅 2025-09-23-An Android app that showcases the MVP pattern and RxJava
+* [MovieGuide](https://github.com/esoxjem/MovieGuide) ⭐ 2,592 | 🐛 1 | 🌐 Java | 📅 2025-09-23-An Android app that showcases the MVP pattern and RxJava
 
-* [Intro-To-RxJava](https://github.com/Froussios/Intro-To-RxJava) ⭐ 2,027 | 🐛 21 | 🌐 Java | 📅 2022-03-16 -RxJava实例入门
+* [Intro-To-RxJava](https://github.com/Froussios/Intro-To-RxJava) ⭐ 2,026 | 🐛 21 | 🌐 Java | 📅 2022-03-16 -RxJava实例入门
 
-* [learnrxjava](https://github.com/jhusain/learnrxjava) ⭐ 753 | 🐛 8 | 🌐 Java | 📅 2017-10-09 -RxJava例子
+* [learnrxjava](https://github.com/jhusain/learnrxjava) ⭐ 752 | 🐛 8 | 🌐 Java | 📅 2017-10-09 -RxJava例子
 
-* [RxWeather](https://github.com/SmartDengg/RxWeather) ⭐ 562 | 🐛 1 | 🌐 Java | 📅 2016-05-15
+* [RxWeather](https://github.com/SmartDengg/RxWeather) ⭐ 560 | 🐛 1 | 🌐 Java | 📅 2016-05-15
   -Architecting Android with RxJava
 
-* [RxBlur](https://github.com/SmartDengg/RxBlur) ⭐ 542 | 🐛 0 | 🌐 Java | 📅 2018-11-08-用RxJava处理和操作高斯模糊效果的简单用例。
+* [RxBlur](https://github.com/SmartDengg/RxBlur) ⭐ 541 | 🐛 0 | 🌐 Java | 📅 2018-11-08-用RxJava处理和操作高斯模糊效果的简单用例。
 
 ## Library
 
-* [retrofit](https://github.com/square/retrofit) ⭐ 43,944 | 🐛 149 | 🌐 Java | 📅 2026-12-02 -支持RxJava的网络请求库
+* [retrofit](https://github.com/square/retrofit) ⭐ 43,938 | 🐛 148 | 🌐 Java | 📅 2026-12-31 -支持RxJava的网络请求库
 
-* [RxAndroid](https://github.com/ReactiveX/RxAndroid) ⭐ 19,892 | 🐛 1 | 🌐 Java | 📅 2026-11-02 -RxJava的Android拓展
+* [RxAndroid](https://github.com/ReactiveX/RxAndroid) ⭐ 19,868 | 🐛 1 | 🌐 Java | 📅 2026-12-15 -RxJava的Android拓展
 
 * [RxPermissions](https://github.com/tbruyelle/RxPermissions) ⚠️ Archived -RxJava实现的Android运行时权限控制
 
 * [RxBinding](https://github.com/JakeWharton/RxBinding) ⚠️ Archived -安卓UI控件的RxJava绑定API
 
-* [RxLifecycle](https://github.com/trello/RxLifecycle) ⭐ 7,627 | 🐛 4 | 🌐 Java | 📅 2023-03-23 -帮助使用了RxJava的安卓应用控制生命周期
+* [RxLifecycle](https://github.com/trello/RxLifecycle) ⭐ 7,619 | 🐛 4 | 🌐 Java | 📅 2023-03-23 -帮助使用了RxJava的安卓应用控制生命周期
 
 * [sqlbrite](https://github.com/square/sqlbrite) ⚠️ Archived -支持RxJava的sqlite数据库
 
-* [storio](https://github.com/pushtorefresh/storio) ⭐ 2,525 | 🐛 42 | 🌐 Java | 📅 2023-09-16 -支持RxJava的数据库
+* [storio](https://github.com/pushtorefresh/storio) ⭐ 2,521 | 🐛 42 | 🌐 Java | 📅 2023-09-16 -支持RxJava的数据库
 
-* [Android-ReactiveLocation](https://github.com/mcharmas/Android-ReactiveLocation) ⭐ 2,093 | 🐛 33 | 🌐 Java | 📅 2024-07-18 -Google Play Service API wrapped in RxJava
+* [Android-ReactiveLocation](https://github.com/mcharmas/Android-ReactiveLocation) ⭐ 2,088 | 🐛 33 | 🌐 Java | 📅 2024-07-18 -Google Play Service API wrapped in RxJava
 
-* [reark](https://github.com/reark/reark) ⭐ 2,053 | 🐛 10 | 🌐 Java | 📅 2018-06-23 -RxJava architecture library for Android
+* [reark](https://github.com/reark/reark) ⭐ 2,054 | 🐛 10 | 🌐 Java | 📅 2018-06-23 -RxJava architecture library for Android
 
-* [rx-preferences](https://github.com/f2prateek/rx-preferences) ⭐ 1,517 | 🐛 19 | 🌐 Java | 📅 2023-05-24 -使SharedPreferences支持RxJava
+* [rx-preferences](https://github.com/f2prateek/rx-preferences) ⭐ 1,515 | 🐛 19 | 🌐 Java | 📅 2023-05-24 -使SharedPreferences支持RxJava
 
-* [frodo](https://github.com/android10/frodo) ⭐ 1,459 | 🐛 16 | 🌐 Java | 📅 2018-08-30 -Android Library for Logging RxJava Observables and Subscribers.
+* [frodo](https://github.com/android10/frodo) ⭐ 1,457 | 🐛 16 | 🌐 Java | 📅 2018-08-30 -Android Library for Logging RxJava Observables and Subscribers.
 
 ## Stackoverflow
 
@@ -159,4 +159,4 @@ RxJava resources
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
